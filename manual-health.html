@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Health and baselines: the QuitForecast manual</title>
-<meta name="description" content="The forecast says your body recovers. The Health tab is where your own Apple Health data gets to agree, against your own before.">
+<meta name="description" content="The Health tab holds both halves. First, what studies say your body gets back. Under it, your own Apple Health data, which gets to agree or not, again">
 <meta name="referrer" content="no-referrer">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://quitforecast.com/manual-health.html">
 <meta property="og:title" content="Health and baselines: the QuitForecast manual">
-<meta property="og:description" content="The forecast says your body recovers. The Health tab is where your own Apple Health data gets to agree, against your own before.">
+<meta property="og:description" content="The Health tab holds both halves. First, what studies say your body gets back. Under it, your own Apple Health data, which gets to agree or not, again">
 <meta property="og:site_name" content="QuitForecast">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://quitforecast.com/og.jpg">
@@ -180,6 +180,7 @@ footer a { color: var(--dim); display: inline-block; padding-block: 0.2rem; }
       </li>
       <li><a href="/manual-health.html" aria-current="page">Health</a>
       <ul>
+        <li><a href="#what-your-body-gets-back">What your body gets back</a></li>
         <li><a href="#the-five-metrics">The five metrics</a></li>
         <li><a href="#the-baseline">The baseline</a></li>
         <li><a href="#what-never-leaves-the-phone">What never leaves the phone</a></li>
@@ -216,18 +217,25 @@ footer a { color: var(--dim); display: inline-block; padding-block: 0.2rem; }
     </ul>
   </nav>
   <h1>Health and baselines</h1>
-  <p class="lede">The forecast says your body recovers. The Health tab is where your own Apple Health data gets to agree, against your own before.</p>
+  <p class="lede">The Health tab holds both halves. First, what studies say your body gets back. Under it, your own Apple Health data, which gets to agree or not, against your own before.</p>
+  <div class="entrycard" id="what-your-body-gets-back">
+    <h2>What your body gets back</h2>
+    <p class="entrylede">The first card on the Health tab, for every reader, with a watch or without. It lists the systems studies say recover after you stop, and how far along each should be by this day. It is not a measurement of you.</p>
+    <p>Each row is one system, with a bar and a percent of its expected recovery. A tap opens its curve, with what it was doing, what is healing, and the numbers of the studies behind it. Systems that have fully recovered fold into one line at the foot.</p>
+    <p>The small bars on Today are the same systems, and a tap on them opens this tab. If you set goals, the systems that serve the first one lead.</p>
+  </div>
   <div class="entrycard" id="the-five-metrics">
     <h2>The five metrics</h2>
     <p class="entrylede">Resting heart rate, heart rate variability, cardio fitness, respiratory rate and blood oxygen. Each card says in a sentence how the measure has moved since you stopped, with your own before beside it. A tap opens every day, and what published research expects.</p>
     <p>Each card sets the average of your last seven daily readings against your average from before you stopped. Once both sides hold five days, it says the difference in words. A tap opens the full chart of your daily averages from Apple Health, with your pre-quit baseline drawn across it. Beneath the chart sits what published research expects that metric to do after quitting, with the study named. Your chart is allowed to disagree with the research; the app never edits your line to match the story.</p>
-    <p>Heart rate variability is worth knowing about: nicotine suppresses it, and it can climb once you stop. The readings need an Apple Watch or a similar sensor feeding Apple Health; without one the tab says so and waits.</p>
+    <p>Heart rate variability is worth knowing about: nicotine suppresses it, and it can climb once you stop. The readings need an Apple Watch or a similar sensor feeding Apple Health; without one this part of the tab says so and waits. The card above it needs no device.</p>
   </div>
   <div class="entrycard" id="the-baseline">
     <h2>The baseline</h2>
     <p class="entrylede">Your own average from before the quit, drawn only when enough pre-quit days exist to mean something. A baseline from two readings is noise, so the app waits rather than guesses.</p>
-    <p>The baseline is your average from the fourteen days before the day you first stopped. Those are fourteen days you did not know you were recording, which is what makes the before-and-after honest. A slip does not move it: the chart starts at the day you first stopped, and a restart is a marked line on it. Backdate your quit accurately at setup so the line lands inside the history your watch actually holds.</p>
+    <p>The baseline is your average from the fourteen days before the day you first stopped. Those are fourteen days you did not know you were recording, which is what makes the before-and-after honest. A slip does not move it: the chart starts at the day you first stopped, and a restart is a marked line on it. Where a slip went on past the day it began, those days are shaded. Backdate your quit accurately at setup so the line lands inside the history your watch actually holds.</p>
     <p>If those days hold too few readings to mean anything, no baseline is drawn and the chart stands alone. A dotted line invented from two data points would be the chart lying with statistics.</p>
+    <p>From iOS 27, Apple Health asks how much to share with an app: the past 30 days, or everything recorded. Share the past 30 days and some or all of the fourteen days before you stopped can fall outside what the app may read. A card that has readings since you stopped, and fewer than five of those days to set them against, says the day sharing starts from and counts nothing it cannot see. To share the earlier days, open the Settings app on your iPhone, then Privacy &amp; Security, then Health, then QuitForecast, and set each reading to Full Access.</p>
   </div>
   <div class="entrycard" id="what-never-leaves-the-phone">
     <h2>What never leaves the phone</h2>
